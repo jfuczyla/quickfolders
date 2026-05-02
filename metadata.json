@@ -1,0 +1,11 @@
+{
+  "name": "Quick Folders",
+  "description": "Quickly open predefined folders using a global shortcut",
+  "uuid": "quickfolders@local",
+  "gettext-domain": "quickfolders",
+  "version": 1,
+  "shell-version": [
+    "40"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.quickfolders"
+}

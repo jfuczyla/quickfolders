@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.quickfolders" path="/org/gnome/shell/extensions/quickfolders/">
+    <key name="shortcut" type="as">
+      <default><![CDATA[['<Super>f']]]></default>
+      <summary>Global shortcut</summary>
+      <description>Shortcut to open the folder menu</description>
+    </key>
+    <key name="folder-count" type="i">
+      <default>12</default>
+      <range min="0" max="20"/>
+      <summary>Number of folder slots</summary>
+    </key>
+    <key name="overlay-opacity" type="i">
+      <default>26</default>
+      <range min="0" max="80"/>
+      <summary>Backdrop dim opacity as percent</summary>
+    </key>
+    <key name="name-1" type="s"><default>""</default></key>
+    <key name="path-1" type="s"><default>""</default></key>
+    <key name="color-1" type="s"><default>""</default></key>
+    <key name="name-2" type="s"><default>""</default></key>
+    <key name="path-2" type="s"><default>""</default></key>
+    <key name="color-2" type="s"><default>""</default></key>
+    <key name="name-3" type="s"><default>""</default></key>
+    <key name="path-3" type="s"><default>""</default></key>
+    <key name="color-3" type="s"><default>""</default></key>
+    <key name="name-4" type="s"><default>""</default></key>
+    <key name="path-4" type="s"><default>""</default></key>
+    <key name="color-4" type="s"><default>""</default></key>
+    <key name="name-5" type="s"><default>""</default></key>
+    <key name="path-5" type="s"><default>""</default></key>
+    <key name="color-5" type="s"><default>""</default></key>
+    <key name="name-6" type="s"><default>""</default></key>
+    <key name="path-6" type="s"><default>""</default></key>
+    <key name="color-6" type="s"><default>""</default></key>
+    <key name="name-7" type="s"><default>""</default></key>
+    <key name="path-7" type="s"><default>""</default></key>
+    <key name="color-7" type="s"><default>""</default></key>
+    <key name="name-8" type="s"><default>""</default></key>
+    <key name="path-8" type="s"><default>""</default></key>
+    <key name="color-8" type="s"><default>""</default></key>
+    <key name="name-9" type="s"><default>""</default></key>
+    <key name="path-9" type="s"><default>""</default></key>
+    <key name="color-9" type="s"><default>""</default></key>
+    <key name="name-10" type="s"><default>""</default></key>
+    <key name="path-10" type="s"><default>""</default></key>
+    <key name="color-10" type="s"><default>""</default></key>
+    <key name="name-11" type="s"><default>""</default></key>
+    <key name="path-11" type="s"><default>""</default></key>
+    <key name="color-11" type="s"><default>""</default></key>
+    <key name="name-12" type="s"><default>""</default></key>
+    <key name="path-12" type="s"><default>""</default></key>
+    <key name="color-12" type="s"><default>""</default></key>
+    <key name="name-13" type="s"><default>""</default></key>
+    <key name="path-13" type="s"><default>""</default></key>
+    <key name="color-13" type="s"><default>""</default></key>
+    <key name="name-14" type="s"><default>""</default></key>
+    <key name="path-14" type="s"><default>""</default></key>
+    <key name="color-14" type="s"><default>""</default></key>
+    <key name="name-15" type="s"><default>""</default></key>
+    <key name="path-15" type="s"><default>""</default></key>
+    <key name="color-15" type="s"><default>""</default></key>
+    <key name="name-16" type="s"><default>""</default></key>
+    <key name="path-16" type="s"><default>""</default></key>
+    <key name="color-16" type="s"><default>""</default></key>
+    <key name="name-17" type="s"><default>""</default></key>
+    <key name="path-17" type="s"><default>""</default></key>
+    <key name="color-17" type="s"><default>""</default></key>
+    <key name="name-18" type="s"><default>""</default></key>
+    <key name="path-18" type="s"><default>""</default></key>
+    <key name="color-18" type="s"><default>""</default></key>
+    <key name="name-19" type="s"><default>""</default></key>
+    <key name="path-19" type="s"><default>""</default></key>
+    <key name="color-19" type="s"><default>""</default></key>
+    <key name="name-20" type="s"><default>""</default></key>
+    <key name="path-20" type="s"><default>""</default></key>
+    <key name="color-20" type="s"><default>""</default></key>
+  </schema>
+</schemalist>
